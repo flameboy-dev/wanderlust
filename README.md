@@ -149,5 +149,5 @@ http://localhost:8080
 
 ## 📜 License
 
-ISC
+MIT
 
