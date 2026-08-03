@@ -15,7 +15,7 @@
   "dependencies": {
     "@maptiler/client": "^2.6.0",
     "@maptiler/sdk": "^3.9.0",
-    "cloudinary": "^2.10.0",
+    "cloudinary": "^1.41.3",
     "connect-flash": "^0.1.1",
     "connect-mongo": "^6.0.0",
     "cookie-parser": "^1.4.7",
