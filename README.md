@@ -1,4 +1,4 @@
-<h1 align="center" style="font-size: 64px; line-height: 1.1;">✨ Wanderlust ✨</h1>
+<h1 align="center" style="font-size: 75px; line-height: 1.1;">✨ Wanderlust ✨</h1>
 
 <p align="center">
   <em>A beautifully modern travel listing app with secure auth, image uploads, reviews, and geocoding.</em>
