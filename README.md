@@ -1,64 +1,73 @@
-# Wanderlust
+<h1 align="center" style="font-size: 64px; line-height: 1.1;">✨ Wanderlust ✨</h1>
 
-A full-stack travel listing application built with Node.js, Express, MongoDB, Passport authentication, Cloudinary image uploads, and MapTiler geocoding.
+<p align="center">
+  <em>A beautifully modern travel listing app with secure auth, image uploads, reviews, and geocoding.</em>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Node.js-22.16.0-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express-4.22.1-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
+  <img src="https://img.shields.io/badge/MongoDB-7.8.8-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Cloudinary-Image%20Upload-blue?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Cloudinary" />
+</p>
 
 ---
 
 ## 🚀 Project Overview
 
-Wanderlust allows users to:
+Wanderlust is a full-stack travel listing platform where users can discover, create, and manage destination listings with photos, location data, and reviews.
 
-- create travel listings with images
-- add location details
-- store listings in MongoDB
-- write and delete reviews
-- authenticate with local user registration and login
-- manage sessions via MongoDB
-- use geocoding for map-enabled locations
-- upload files to Cloudinary
+<p align="center">
+  <img src="https://img.shields.io/badge/Live%20Experience-Mobile%20Friendly-ff69b4?style=for-the-badge" alt="Mobile Friendly" />
+  <img src="https://img.shields.io/badge/Secure%20Auth-Passport-yellow?style=for-the-badge" alt="Secure Auth" />
+  <img src="https://img.shields.io/badge/Geo%20Search-MapTiler-orange?style=for-the-badge" alt="MapTiler" />
+</p>
+
+### What users can do:
+
+- Create travel listings with destination, price, and image
+- Upload listing images directly to Cloudinary
+- Save listing location geometry using MapTiler geocoding
+- Add and delete reviews for listings
+- Securely register, log in, and manage sessions
 
 ---
 
 ## 📦 Key Technologies
 
-- Node.js
-- Express
-- MongoDB / Mongoose
-- Passport.js / Passport-Local-Mongoose
-- Cloudinary
-- Multer
-- MapTiler
-- EJS + EJS Mate
-- Express Session + Connect-Mongo
-- Joi validation
+| Frontend | Backend | Database | Integrations |
+| --- | --- | --- | --- |
+| EJS + EJS Mate | Express | MongoDB / Mongoose | Cloudinary |
+| HTML/CSS | Node.js | Passport.js | MapTiler |
+|  | Joi validation | connect-mongo | Multer |
 
 ---
 
 ## 🧩 Features
 
-- User registration and login
-- Authorization for listing ownership
-- Create, read, update, delete travel listings
-- Upload images directly to Cloudinary
-- Add reviews to listings
-- Validate listing and review input
-- Flash messaging for success/error feedback
-- Persistent sessions stored in MongoDB
+- User registration and login with Passport
+- Authorization checks for listing ownership
+- Full CRUD for travel listings
+- Image upload, storage, and resizing via Cloudinary
+- Review creation and deletion
+- Request validation using Joi
+- Flash messaging for UI notifications
+- Session persistence in MongoDB
 
 ---
 
 ## 📁 Project Structure
 
-- `app.js` — main Express application
+- `app.js` — main Express application entrypoint
 - `routes/` — listing, review, and user routing
-- `controllers/` — request handling and business logic
-- `models/` — Mongoose schemas for listings, users, and reviews
-- `views/` — EJS templates for pages
-- `public/` — static assets
-- `utils/` — custom error wrapper, Cloudinary upload helper
-- `middleware.js` — auth and validation middleware
-- `cloudConfig.js` — Cloudinary initialization
-- `upload.js` — file upload middleware
+- `controllers/` — controller logic for routes
+- `models/` — Mongoose schema models
+- `views/` — EJS templates and layouts
+- `public/` — static CSS and JS assets
+- `utils/` — error handling and Cloudinary upload helper
+- `middleware.js` — authentication and validation middleware
+- `cloudConfig.js` — Cloudinary configuration
+- `upload.js` — Multer file upload setup
 
 ---
 
@@ -108,12 +117,12 @@ http://localhost:8080
 
 ## 📌 Routes
 
-- `/listings` — all listings
-- `/listings/new` — add listing
-- `/listings/:id` — view listing
+- `/listings` — view all listings
+- `/listings/new` — add a new listing
+- `/listings/:id` — listing details
 - `/listings/:id/edit` — edit listing
 - `/listings/:id/reviews` — add review
-- `/signup` — register
+- `/signup` — register new user
 - `/login` — login
 - `/logout` — logout
 
@@ -141,3 +150,4 @@ http://localhost:8080
 ## 📜 License
 
 ISC
+
